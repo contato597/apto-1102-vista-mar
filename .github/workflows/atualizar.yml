@@ -2,7 +2,8 @@ name: Atualizar disponibilidade
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # a cada 15 min (o GitHub pode atrasar alguns minutos)
+    # A cada 15 min, fora dos minutos "redondos" (o GitHub atrasa ou pula execuções em :00/:15/:30/:45).
+    - cron: "4,19,34,49 * * * *"
   workflow_dispatch:          # botão "Run workflow" para atualizar na hora
   push:
     branches: [main]
@@ -52,4 +53,14 @@ jobs:
           path: site
 
       - id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      # Às vezes o GitHub ainda não "enxerga" o pacote recém-enviado. Espera e tenta de novo.
+      - name: Esperar antes de tentar de novo
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
