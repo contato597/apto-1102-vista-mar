@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Apto 1102 · Vista Mar — Centro de Itapema</title>
+<meta name="description" content="Datas livres do Apto 1102 Vista Mar, no Centro de Itapema, atualizadas automaticamente.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Apto 1102 · Vista Mar — Centro de Itapema">
+<meta property="og:description" content="3 suítes, vista mar, 2 vagas. Veja as datas livres, atualizadas automaticamente.">
+<meta property="og:image" content="https://contato597.github.io/apto-1102-vista-mar/fotos/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://contato597.github.io/apto-1102-vista-mar/">
+<meta name="theme-color" content="#0f2b3a">
+<style>
+:root{
+  --ink:#14232c; --muted:#5d6b73; --faint:#93a0a7; --line:#e4e1da; --bg:#f7f5f1; --card:#fff;
+  --sea:#0f2b3a; --teal:#0b6e69; --free:#e2f2ef; --free-ink:#0a5753; --busy:#ece9e3; --busy-ink:#a29d94;
+  --warn:#8a4b06; --warn-bg:#fdf2d6;
+  --r:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* capa */
+.hero{position:relative;min-height:62vh;max-height:640px;display:flex;align-items:flex-end;color:#fff;background:var(--sea)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 58%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,24,33,.05) 30%,rgba(9,24,33,.78) 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-bottom:30px}
+.tag{display:inline-block;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:5px 12px;margin-bottom:12px}
+h1{font-size:clamp(32px,6vw,54px);line-height:1.04;letter-spacing:-.025em;margin:0 0 8px;font-weight:700}
+.hero p{margin:0;font-size:clamp(15px,2.2vw,18px);opacity:.92;max-width:620px}
+
+/* fatos */
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13.5px;white-space:nowrap}
+@media (max-width:480px){.facts{gap:6px}.fact{font-size:13px;padding:5px 10px}}
+.fact b{font-weight:650}
+
+section{margin:34px 0}
+h2{font-size:22px;letter-spacing:-.015em;margin:0 0 4px}
+.lead{color:var(--muted);margin:0 0 16px;font-size:15px}
+
+/* status de atualização */
+.status{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted);margin:0 0 16px}
+.dot{width:8px;height:8px;border-radius:50%;background:#26a269;box-shadow:0 0 0 4px rgba(38,162,105,.15);flex:none}
+.status.stale .dot{background:#d08a0d;box-shadow:0 0 0 4px rgba(208,138,13,.18)}
+.alert{display:none;background:var(--warn-bg);color:var(--warn);border-radius:12px;padding:12px 14px;font-size:14.5px;margin:0 0 16px}
+.alert.on{display:block}
+
+/* próximas datas livres */
+.ranges{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.range{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:12px;padding:12px 14px}
+.range .d{font-weight:650;font-size:16px}
+.range .n{color:var(--muted);font-size:13.5px;margin-top:2px}
+.none{color:var(--muted)}
+
+/* calendário */
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13.5px;color:var(--muted);margin:0 0 14px}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.sw{width:16px;height:16px;border-radius:5px;display:inline-block}
+.sw.free{background:var(--free);border:1px solid #bfe2dc}
+.sw.busy{background:var(--busy)}
+.months{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.month{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 14px 14px}
+.month h3{margin:0 0 10px;font-size:16px;text-transform:capitalize;letter-spacing:-.005em}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.wd{font-size:11px;color:var(--faint);text-align:center;padding-bottom:2px;text-transform:uppercase;letter-spacing:.04em}
+.day{aspect-ratio:1;display:grid;place-items:center;border-radius:9px;font-size:14px;font-variant-numeric:tabular-nums;position:relative}
+.day.free{background:var(--free);color:var(--free-ink);font-weight:600}
+.day.busy{background:var(--busy);color:var(--busy-ink);text-decoration:line-through;text-decoration-thickness:1.5px}
+.day.past{color:#c9c5be}
+.day.today{outline:2px solid var(--sea);outline-offset:1px}
+.more{display:block;margin:16px auto 0;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 18px;font:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
+.more:hover{border-color:#cbc6bc}
+
+/* fotos */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.gallery a{display:block;border-radius:12px;overflow:hidden;background:var(--busy);aspect-ratio:4/3}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.gallery a:hover img{transform:scale(1.03)}
+@media (max-width:720px){.gallery{grid-template-columns:repeat(2,1fr)}}
+
+.details{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px 24px;margin:0;padding:0;list-style:none}
+.details li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+
+footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 40px;color:var(--muted);font-size:14px}
+.wa{display:none;align-items:center;gap:8px;background:#1a9e4f;color:#fff;text-decoration:none;font-weight:600;border-radius:999px;padding:12px 20px;margin-top:12px}
+.wa.on{display:inline-flex}
+@media (prefers-reduced-motion:reduce){.gallery img{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img src="fotos/vista-mar.jpg" alt="Vista para o mar a partir da sacada do apartamento" fetchpriority="high">
+  <div class="wrap">
+    <span class="tag">Temporada · Itapema/SC</span>
+    <h1>Apto 1102 · Vista Mar</h1>
+    <p>Centro de Itapema, a poucos passos da Praia do Canto. 3 suítes, até 6 hóspedes e 2 vagas de garagem.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="facts">
+    <span class="fact"><b>3 suítes</b> com ar</span>
+    <span class="fact"><b>Até 6</b> hóspedes</span>
+    <span class="fact"><b>Churrasqueira</b> a carvão</span>
+    <span class="fact"><b>2 vagas</b></span>
+    <span class="fact">Check-in <b>15h</b> · saída <b>11h</b></span>
+  </div>
+
+  <section aria-labelledby="t-livres">
+    <h2 id="t-livres">Datas livres</h2>
+    <p class="lead">O calendário é o mesmo do Airbnb e se atualiza sozinho. Para fechar uma data, confirme com o Mateus.</p>
+    <p class="status" id="status"><span class="dot" aria-hidden="true"></span><span id="status-txt">Carregando o calendário…</span></p>
+    <p class="alert" id="alert" role="status"></p>
+    <div class="ranges" id="ranges"></div>
+  </section>
+
+  <section aria-labelledby="t-cal">
+    <h2 id="t-cal">Calendário</h2>
+    <div class="legend">
+      <span><i class="sw free"></i>Noite livre</span>
+      <span><i class="sw busy"></i>Ocupado</span>
+    </div>
+    <div class="months" id="months"></div>
+    <button class="more" id="more" type="button" hidden>Ver mais meses</button>
+  </section>
+
+  <section aria-labelledby="t-fotos">
+    <h2 id="t-fotos">Fotos</h2>
+    <div class="gallery">
+      <a href="fotos/capa-sacada.jpg" target="_blank" rel="noopener"><img loading="lazy" src="fotos/capa-sacada.jpg" alt="Sacada gourmet com churrasqueira e vista"></a>
+      <a href="fotos/living.jpg" target="_blank" rel="noopener"><img loading="lazy" src="fotos/living.jpg" alt="Living com jantar e cozinha integrados"></a>
+      <a href="fotos/sala.jpg" target="_blank" rel="noopener"><img loading="lazy" src="fotos/sala.jpg" alt="Sala de estar"></a>
+      <a href="fotos/cozinha.jpg" target="_blank" rel="noopener"><img loading="lazy" src="fotos/cozinha.jpg" alt="Cozinha completa"></a>
+      <a href="fotos/suite-vista.jpg" target="_blank" rel="noopener"><img loading="lazy" src="fotos/suite-vista.jpg" alt="Suíte com vista"></a>
+      <a href="fotos/suite.jpg" target="_blank" rel="noopener"><img loading="lazy" src="fotos/suite.jpg" alt="Suíte"></a>
+      <a href="fotos/banheiro.jpg" target="_blank" rel="noopener"><img loading="lazy" src="fotos/banheiro.jpg" alt="Banheiro de suíte"></a>
+      <a href="fotos/vista-mar.jpg" target="_blank" rel="noopener"><img loading="lazy" src="fotos/vista-mar.jpg" alt="Vista do mar pela sacada"></a>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-detalhes">
+    <h2 id="t-detalhes">O apartamento</h2>
+    <ul class="details">
+      <li>3 suítes (1 cama queen + 2 camas de casal)</li>
+      <li>Ar-condicionado em todas as suítes</li>
+      <li>4 banheiros, com água quente a gás</li>
+      <li>Sacada gourmet com churrasqueira a carvão</li>
+      <li>Cozinha completa, integrada à sala</li>
+      <li>Lavanderia com máquina de lavar</li>
+      <li>2 vagas de garagem</li>
+      <li>Wi-Fi e TV</li>
+      <li>Entrada com fechadura digital</li>
+      <li>Não aceita animais</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    Apto 1102 · Vista Mar — Centro de Itapema/SC. As datas vêm do calendário do anúncio e podem levar alguns minutos para atualizar.
+    <br><a class="wa" id="wa" target="_blank" rel="noopener">Consultar datas no WhatsApp</a>
+  </div>
+</footer>
+
+<script>
+// Número do WhatsApp para o botão do rodapé (só números, com 55 e DDD). Vazio = sem botão.
+const WHATSAPP = "";
+
+const STALE_HOURS = 3;          // acima disso, avisa que pode estar desatualizado
+const MONTHS_FIRST = 6;         // meses mostrados de início
+const MONTHS_MAX = 12;
+const MONTHS = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+const MON = ["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
+const WD = ["dom","seg","ter","qua","qui","sex","sáb"];
+
+const key = d => d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0");
+const parse = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y, m-1, d); };
+const addDays = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
+const fmt = d => d.getDate() + " " + MON[d.getMonth()];
+let shown = MONTHS_FIRST;
+let data = null;
+
+if (WHATSAPP) {
+  const wa = document.getElementById("wa");
+  wa.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent("Oi, Mateus! Vi as datas do Apto 1102 Vista Mar e queria consultar:");
+  wa.classList.add("on");
+}
+
+function busySet(d){
+  const s = new Set();
+  for (const [ini, fim] of d.ocupado || []) {
+    for (let x = parse(ini), end = parse(fim); x < end; x = addDays(x, 1)) s.add(key(x));
+  }
+  return s;
+}
+
+function renderStatus(d){
+  const st = document.getElementById("status"), txt = document.getElementById("status-txt"), al = document.getElementById("alert");
+  const when = new Date(d.atualizado);
+  const mins = Math.round((Date.now() - when.getTime()) / 60000);
+  const hora = when.toLocaleTimeString("pt-BR", {hour:"2-digit", minute:"2-digit", timeZone:"America/Sao_Paulo"});
+  const dia = when.toLocaleDateString("pt-BR", {day:"2-digit", month:"2-digit", timeZone:"America/Sao_Paulo"});
+  const hoje = new Date().toLocaleDateString("pt-BR", {day:"2-digit", month:"2-digit", timeZone:"America/Sao_Paulo"});
+  txt.textContent = "Atualizado " + (dia === hoje ? "hoje" : "em " + dia) + " às " + hora + (mins < 60 ? " (há " + Math.max(mins,0) + " min)" : "");
+  const stale = mins > STALE_HOURS * 60;
+  st.classList.toggle("stale", stale);
+  al.classList.toggle("on", stale);
+  al.textContent = stale ? "O calendário não se atualiza há algumas horas. Confirme as datas com o Mateus antes de passar ao cliente." : "";
+}
+
+function renderRanges(busy){
+  const box = document.getElementById("ranges");
+  const today = new Date(); today.setHours(0,0,0,0);
+  const limit = addDays(today, 200);
+  const out = [];
+  let start = null;
+  for (let d = today; d <= limit; d = addDays(d, 1)) {
+    const free = !busy.has(key(d)) && d < limit;
+    if (free && !start) start = d;
+    if ((!free || d.getTime() === limit.getTime()) && start) {
+      const nights = Math.round((d - start) / 86400000);
+      const aberto = free || d.getTime() === limit.getTime() && !busy.has(key(d));
+      if (nights >= 2) out.push([start, d, nights, aberto]);
+      start = null;
+    }
+    if (out.length >= 6) break;
+  }
+  box.replaceChildren();
+  if (!out.length) { const p = document.createElement("p"); p.className = "none"; p.textContent = "Sem datas livres nos próximos meses."; box.append(p); return; }
+  for (const [ini, fim, n, aberto] of out) {
+    const el = document.createElement("div"); el.className = "range";
+    const a = document.createElement("div"); a.className = "d";
+    const b = document.createElement("div"); b.className = "n";
+    if (aberto) {
+      a.textContent = "A partir de " + fmt(ini) + ": tudo livre";
+      b.textContent = "Todas as noites seguintes estão livres nos próximos meses";
+    } else {
+      a.textContent = "Entrada " + fmt(ini) + " → saída até " + fmt(fim);
+      b.textContent = n + " noites livres seguidas";
+    }
+    el.append(a, b); box.append(el);
+  }
+}
+
+function renderMonths(busy){
+  const box = document.getElementById("months");
+  const today = new Date(); today.setHours(0,0,0,0);
+  box.replaceChildren();
+  for (let i = 0; i < shown; i++) {
+    const first = new Date(today.getFullYear(), today.getMonth() + i, 1);
+    const m = document.createElement("div"); m.className = "month";
+    const h = document.createElement("h3"); h.textContent = MONTHS[first.getMonth()] + " " + first.getFullYear();
+    const g = document.createElement("div"); g.className = "grid"; g.setAttribute("role", "grid");
+    for (const w of WD) { const c = document.createElement("div"); c.className = "wd"; c.textContent = w; g.append(c); }
+    for (let k = 0; k < first.getDay(); k++) g.append(document.createElement("div"));
+    const days = new Date(first.getFullYear(), first.getMonth() + 1, 0).getDate();
+    for (let n = 1; n <= days; n++) {
+      const d = new Date(first.getFullYear(), first.getMonth(), n);
+      const c = document.createElement("div");
+      const past = d < today, isBusy = busy.has(key(d));
+      c.className = "day " + (past ? "past" : isBusy ? "busy" : "free") + (d.getTime() === today.getTime() ? " today" : "");
+      c.textContent = n;
+      c.setAttribute("aria-label", n + " de " + MONTHS[d.getMonth()] + ": " + (past ? "passou" : isBusy ? "ocupado" : "livre"));
+      g.append(c);
+    }
+    m.append(h, g); box.append(m);
+  }
+  const more = document.getElementById("more");
+  more.hidden = shown >= MONTHS_MAX;
+}
+
+function render(){
+  if (!data) return;
+  const busy = busySet(data);
+  renderStatus(data); renderRanges(busy); renderMonths(busy);
+}
+
+async function load(){
+  try {
+    const r = await fetch("disponibilidade.json?t=" + Date.now(), {cache: "no-store"});
+    if (!r.ok) throw new Error(r.status);
+    data = await r.json();
+    render();
+  } catch (e) {
+    if (!data) {
+      document.getElementById("status-txt").textContent = "Não consegui carregar o calendário agora.";
+      const al = document.getElementById("alert");
+      al.textContent = "Tente recarregar a página em instantes ou confirme as datas com o Mateus.";
+      al.classList.add("on");
+    }
+  }
+}
+
+document.getElementById("more").addEventListener("click", () => { shown = MONTHS_MAX; render(); });
+load();
+setInterval(load, 5 * 60 * 1000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
+</script>
+</body>
+</html>

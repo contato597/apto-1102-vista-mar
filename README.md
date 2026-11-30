@@ -1,0 +1,22 @@
+# Apto 1102 · Vista Mar — datas livres
+
+Página para corretores e imobiliárias verem as datas livres do apartamento, sem precisar abrir o Airbnb.
+
+**Endereço:** https://contato597.github.io/apto-1102-vista-mar/
+
+## Como funciona
+
+- A cada ~15 minutos, o GitHub Actions lê o calendário (iCal) do anúncio no Airbnb e publica **só as datas ocupadas** em `disponibilidade.json`. Código de reserva, telefone e qualquer outro dado do hóspede ficam de fora.
+- O link do calendário do Airbnb fica guardado como segredo do repositório (`ICAL_URL`), nunca no código.
+- Qualquer data bloqueada ou reservada no Airbnb aparece como ocupada. Se fechar uma reserva por fora (corretor, imobiliária), **bloqueie a data no Airbnb** e a página atualiza sozinha.
+- Se o calendário ficar mais de 3 horas sem atualizar, a página mostra um aviso para confirmar as datas.
+
+## Atualizar na hora
+
+Aba **Actions** → **Atualizar disponibilidade** → **Run workflow**.
+
+## Mudar algo na página
+
+- Textos, fotos e características: `site/index.html`.
+- Botão de WhatsApp: preencha `const WHATSAPP = "55479..."` em `site/index.html`.
+- Fotos: pasta `site/fotos/`.
