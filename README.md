@@ -15,6 +15,16 @@ Página para corretores e imobiliárias verem as datas livres do apartamento, se
 
 Aba **Actions** → **Atualizar disponibilidade** → **Run workflow**.
 
+## Valores por diária
+
+Os valores **não** vêm do Airbnb automaticamente (o calendário iCal só traz datas). Ficam em `site/precos.json`:
+
+- `periodos`: cada período tem `de` e `ate` (as noites), `diaria`, e opcionalmente `fimDeSemana` (sexta e sábado), `excecoes` (um dia com valor diferente), `minNoites` e `obs`.
+- `padrao`: valor das datas fora dos períodos.
+- `descontoSemanal` / `descontoMensal`: aplicados na simulação a partir de 7 e 28 noites.
+
+Quando mudar um preço no Airbnb, mude aqui também.
+
 ## Mudar algo na página
 
 - Textos, fotos e características: `site/index.html`.
