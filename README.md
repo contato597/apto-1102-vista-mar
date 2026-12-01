@@ -11,6 +11,20 @@ Página para corretores e imobiliárias verem as datas livres do apartamento, se
 - Qualquer data bloqueada ou reservada no Airbnb aparece como ocupada. Se fechar uma reserva por fora (corretor, imobiliária), **bloqueie a data no Airbnb** e a página atualiza sozinha.
 - Se o calendário ficar mais de 3 horas sem atualizar, a página mostra um aviso para confirmar as datas.
 
+## Atualização pelo Mac (reforço)
+
+O agendamento do GitHub (`schedule`) não disparou nesta conta. Por isso o Mac do Mateus pede a atualização a cada 15 minutos, sempre que está ligado:
+
+- Script: `~/Library/Scripts/apto-1102-atualizar.sh` (roda `gh workflow run`)
+- Agendamento: `~/Library/LaunchAgents/com.apto1102.atualizar.plist` (launchd, a cada 900 s)
+- Log: `~/Library/Logs/apto-1102-atualizar.log`
+
+Para desligar:
+
+```bash
+launchctl bootout gui/$(id -u)/com.apto1102.atualizar && rm ~/Library/LaunchAgents/com.apto1102.atualizar.plist
+```
+
 ## Atualizar na hora
 
 Aba **Actions** → **Atualizar disponibilidade** → **Run workflow**.
